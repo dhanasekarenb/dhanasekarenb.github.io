@@ -19,7 +19,7 @@ const projects: Project[] = [
         title: "Road Sign Detection",
         tech: "YOLOv5 + CNN-Transformer",
         description: "Final-year project. YOLOv5 finds traffic signs in a live camera feed and a small CNN-Transformer classifier names them, across the 43 GTSRB classes. A PyQt6 desktop app reads the results aloud.",
-        highlights: ["YOLOv5 detection", "43-class GTSRB classifier", "Laptop and phone camera", "PyQt6 app with voice output"],
+        highlights: ["YOLOv5 detection", "Classifier: 92.1% on GTSRB test set", "Laptop and phone camera", "PyQt6 app with voice output"],
         tags: ["Computer Vision", "PyTorch", "YOLO"],
     },
     {
