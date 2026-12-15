@@ -1,204 +1,70 @@
-"use client";
+import { ArrowUpRight } from "lucide-react";
+import Kernel from "@/components/Kernel";
+import NetworkFigure from "@/components/NetworkFigure";
+import { profile, results } from "@/content";
 
-import { motion } from "framer-motion";
-import { ChevronDown } from "lucide-react";
-import Image from "next/image";
-import LayerHeader from "@/components/LayerHeader";
-
+// Layer 00 · Input: who I am, and the numbers my repos back up.
 export default function InputLayer() {
-    const tensorGrid = [
-        [0.92, 0.15, 0.78, 0.44, 0.61],
-        [0.33, 0.87, 0.12, 0.95, 0.28],
-        [0.56, 0.41, 0.73, 0.19, 0.84],
-    ];
-
     return (
-        <section id="input-layer" className="neural-layer relative overflow-hidden">
-            {/* Ambient glow */}
-            <div
-                className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] rounded-full"
-                style={{
-                    background:
-                        "radial-gradient(circle, rgba(0,240,255,0.06) 0%, transparent 70%)",
-                }}
-            />
-
-            {/* Section Label */}
-            <LayerHeader
-                layerNumber="00"
-                title="Input Layer"
-                subtitle="Feature Extraction // High-Level Persona"
-                accentColor="var(--accent-cyan)"
-            />
-
-            <div className="relative z-10 flex flex-col items-center max-w-4xl w-full">
-                {/* Profile Photo + Name - ABOVE THE FOLD */}
-                <div className="flex flex-col md:flex-row items-center gap-8 md:gap-12 w-full">
-                    {/* Profile Photo */}
-                    <motion.div
-                        initial={{ scale: 0.8, opacity: 0 }}
-                        animate={{ scale: 1, opacity: 1 }}
-                        transition={{ duration: 0.6 }}
-                        className="w-40 h-40 md:w-48 md:h-48 rounded-full overflow-hidden border-2 flex-shrink-0"
-                        style={{
-                            borderColor: "rgba(0, 240, 255, 0.3)",
-                            boxShadow: "0 0 40px rgba(0, 240, 255, 0.15), 0 0 80px rgba(0, 240, 255, 0.05)",
-                        }}
-                    >
-                        <Image
-                            src="/profile.jpg"
-                            alt="Dhanasekaren Balasubramanian"
-                            width={192}
-                            height={192}
-                            className="w-full h-full object-cover object-top"
-                            priority
-                        />
-                    </motion.div>
-
-                    {/* Name & Title */}
-                    <motion.div
-                        initial={{ opacity: 0, y: 30 }}
-                        animate={{ opacity: 1, y: 0 }}
-                        transition={{ delay: 0.3, duration: 0.7 }}
-                        className="text-center md:text-left"
-                    >
-                        <h1
-                            className="text-4xl md:text-5xl lg:text-6xl font-bold gradient-text leading-tight"
-                            style={{ fontFamily: "var(--font-outfit)" }}
-                        >
+        <section id="top" className="relative">
+            <div className="mx-auto flex min-h-[calc(100svh-56px)] max-w-[1120px] flex-col justify-center px-6 py-16 md:px-8 md:py-20">
+                <div className="grid items-center gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.12fr)] lg:gap-14">
+                    <div className="rise">
+                        <p className="flex items-center gap-2 font-mono text-xs text-muted">
+                            <Kernel className="text-ink" />
+                            Layer 00 · Input
+                        </p>
+                        <h1 className="mt-6 text-[40px] font-medium leading-[1.04] tracking-[-0.03em] md:text-[56px]">
                             Dhanasekaren
                             <br />
-                            <span className="text-3xl md:text-4xl lg:text-5xl">
-                                Balasubramanian
-                            </span>
+                            Balasubramanian
                         </h1>
-
-                        <div className="h-4" />
-
-                        <motion.div
-                            initial={{ opacity: 0 }}
-                            animate={{ opacity: 1 }}
-                            transition={{ delay: 0.8 }}
-                            className="flex items-center gap-4 justify-center md:justify-start"
-                        >
-                            <div
-                                className="h-px w-10"
-                                style={{ background: "rgba(0, 240, 255, 0.4)" }}
-                            />
-                            <p
-                                className="text-sm md:text-base tracking-[0.12em] uppercase"
-                                style={{
-                                    color: "var(--accent-cyan)",
-                                    fontFamily: "var(--font-jetbrains)",
-                                }}
+                        <p className="mt-4 text-[15px] text-ink">
+                            {profile.role} <span className="text-muted">· {profile.location}</span>
+                        </p>
+                        <p className="mt-6 max-w-[34rem] text-lg leading-[1.6] text-ink-2">{profile.intro}</p>
+                        <div className="mt-8 flex flex-wrap items-center gap-3">
+                            <a
+                                href={`mailto:${profile.email}`}
+                                className="inline-flex h-11 items-center rounded-[10px] bg-ink px-5 text-[15px] font-medium text-paper transition-[background-color,transform] duration-150 hover:bg-[#252c3a] active:scale-[0.98]"
                             >
-                                Machine Learning & Deep Learning
-                            </p>
-                        </motion.div>
-                    </motion.div>
+                                Email me
+                            </a>
+                            <a
+                                href={profile.github}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="inline-flex h-11 items-center gap-1.5 rounded-[10px] border border-line-strong bg-paper px-5 text-[15px] font-medium text-ink transition-colors duration-150 hover:bg-surface"
+                            >
+                                GitHub
+                                <ArrowUpRight size={16} strokeWidth={1.5} className="text-muted" />
+                            </a>
+                        </div>
+                    </div>
+
+                    <div className="rise rise-2">
+                        <NetworkFigure />
+                    </div>
                 </div>
 
-                <div className="h-10 md:h-14" />
-
-                {/* About Me Card */}
-                <motion.div
-                    initial={{ opacity: 0, y: 20 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{ delay: 0.6, duration: 0.7 }}
-                    className="glass-card p-8 px-12 md:p-10 md:px-16 max-w-2xl w-full text-center"
-                >
-                    <p
-                        className="text-xs tracking-[0.25em] uppercase mb-4"
-                        style={{
-                            color: "var(--accent-cyan)",
-                            fontFamily: "var(--font-jetbrains)",
-                        }}
-                    >
-                        feature_vector.about()
-                    </p>
-                    <p
-                        className="text-sm md:text-base leading-relaxed"
-                        style={{
-                            color: "var(--text-secondary)",
-                            fontFamily: "var(--font-outfit)",
-                        }}
-                    >
-                        AI/ML engineer at Forsche Technology Solutions in Chennai. I build
-                        computer vision and LLM features that run inside the company&apos;s
-                        software, and I learn models by implementing them from scratch, from
-                        backpropagation in NumPy to a small GPT.
-                    </p>
-                </motion.div>
-
-                <div className="h-8 md:h-10" />
-
-                {/* Compact Tensor Visualization */}
-                <motion.div
-                    initial={{ opacity: 0, scale: 0.9 }}
-                    animate={{ opacity: 1, scale: 1 }}
-                    transition={{ delay: 1, duration: 0.8 }}
-                    className="flex flex-col items-center"
-                >
-                    <div className="grid grid-cols-5 gap-1">
-                        {tensorGrid.flat().map((val, i) => (
-                            <motion.div
-                                key={i}
-                                initial={{ opacity: 0, scale: 0 }}
-                                animate={{ opacity: 1, scale: 1 }}
-                                transition={{
-                                    delay: 1 + i * 0.03,
-                                    duration: 0.3,
-                                    ease: "backOut",
-                                }}
-                                className="kernel-cell"
-                                style={{
-                                    background: `rgba(0, 240, 255, ${val * 0.15})`,
-                                    width: "28px",
-                                    height: "28px",
-                                }}
-                            >
-                                <span style={{ fontSize: "8px" }}>
-                                    {val.toFixed(2)}
-                                </span>
-                            </motion.div>
+                <div className="rise rise-3 mt-14 md:mt-16">
+                    <p className="mb-4 font-mono text-xs text-muted">Results from my repos</p>
+                    <ul className="grid gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-3">
+                        {results.map((r) => (
+                            <li key={r.value} className="bg-paper">
+                                <a
+                                    href={r.href}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="group flex h-full flex-col gap-2 p-5 transition-colors duration-150 hover:bg-surface md:p-6"
+                                >
+                                    <span className="tabular text-[32px] font-medium leading-none tracking-[-0.02em]">{r.value}</span>
+                                    <span className="text-sm leading-5 text-ink-2">{r.label}</span>
+                                </a>
+                            </li>
                         ))}
-                    </div>
-                    <p
-                        className="text-center text-[10px] tracking-widest uppercase mt-2"
-                        style={{
-                            color: "var(--text-muted)",
-                            fontFamily: "var(--font-jetbrains)",
-                        }}
-                    >
-                        input_tensor.shape = [1, 3, 5, 3]
-                    </p>
-                </motion.div>
-
-                <div className="h-8" />
-
-                {/* Scroll CTA */}
-                <motion.div
-                    initial={{ opacity: 0 }}
-                    animate={{ opacity: 1 }}
-                    transition={{ delay: 1.5 }}
-                    className="flex flex-col items-center gap-2"
-                >
-                    <span
-                        className="text-xs uppercase tracking-widest"
-                        style={{
-                            color: "var(--text-muted)",
-                            fontFamily: "var(--font-jetbrains)",
-                        }}
-                    >
-                        feed forward
-                    </span>
-                    <motion.div
-                        animate={{ y: [0, 8, 0] }}
-                        transition={{ duration: 1.5, repeat: Infinity }}
-                    >
-                        <ChevronDown size={20} style={{ color: "var(--accent-cyan)" }} />
-                    </motion.div>
-                </motion.div>
+                    </ul>
+                </div>
             </div>
         </section>
     );
