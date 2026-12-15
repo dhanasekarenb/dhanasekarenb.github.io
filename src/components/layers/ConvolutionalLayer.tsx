@@ -33,24 +33,25 @@ const skills: Skill[] = [
         icon: <PythonIcon />,
         color: "rgba(0, 240, 255, 0.15)",
         description:
-            "Primary language for Deep Learning, Data Science, and automation. Strong proficiency in building end-to-end ML pipelines, scripting, and research prototyping.",
+            "My main language for machine learning, deep learning and automation.",
         experience: [
-            "Built NeRF-based 3D reconstruction pipelines at Tech Jose",
-            "Developed ML algorithms for production at Polenza",
-            "Road Sign Detection with Mamba Transformer (98% accuracy)",
-            "SRT-finder — intelligent text parsing & search tool",
+            "YOLO and LLM features at Forsche Technology Solutions",
+            "NumPy deep-learning library with hand-written backprop",
+            "Road sign detection with YOLOv5 (final-year project)",
+            "SRT-finder: subtitle checker for a movie collection",
         ],
     },
     {
-        name: "C++",
+        name: "LLMs",
         icon: <Zap className="w-8 h-8 md:w-10 md:h-10" />,
         color: "rgba(123, 47, 255, 0.15)",
         description:
-            "Used for performance-critical applications, systems programming, and optimized inference pipelines. Strong foundation in data structures and algorithms.",
+            "RAG pipelines, LLM chatbots and fine-tuning at work, plus a GPT built from scratch.",
         experience: [
-            "Optimized inference pipelines for real-time processing",
-            "Data structures & algorithms competitive programming",
-            "Systems-level programming and memory management",
+            "Chatbot that answers business questions from MongoDB",
+            "RAG with OCR for document Q&A",
+            "Fine-tuning Qwen and Llama on question-to-query data",
+            "GPT with a self-written BPE tokenizer",
         ],
     },
     {
@@ -60,10 +61,10 @@ const skills: Skill[] = [
         description:
             "End-to-end data science workflow — from data collection, cleaning, and exploratory analysis to feature engineering, modeling, and visualization.",
         experience: [
-            "Data pipeline architecture at Polenza",
-            "Exploratory data analysis & visualization",
+            "EDA with Pandas, Matplotlib and Seaborn",
             "Feature engineering for ML models",
-            "Statistical analysis and hypothesis testing",
+            "PCA and t-SNE",
+            "Clustering: K-means, DBSCAN, GMM",
         ],
     },
     {
@@ -73,10 +74,10 @@ const skills: Skill[] = [
         description:
             "Strong foundation in classical and modern Machine Learning algorithms — from regression and classification to ensemble methods and feature engineering.",
         experience: [
-            "ML algorithm design & deployment at Polenza",
-            "Model evaluation, tuning & optimization",
-            "Supervised & unsupervised learning pipelines",
-            "Production-ready model deployment",
+            "Regression, SVM, decision trees, random forest",
+            "Ensembles: AdaBoost, gradient boosting, XGBoost",
+            "Reinforcement learning: Q-learning and DQN",
+            "Model evaluation and tuning",
         ],
     },
     {
@@ -84,12 +85,12 @@ const skills: Skill[] = [
         icon: <Cpu className="w-8 h-8 md:w-10 md:h-10" />,
         color: "rgba(0, 240, 255, 0.15)",
         description:
-            "Core expertise in Deep Learning architectures — ANN, RNN, and CNN. Hands-on with PyTorch and TensorFlow for training, optimization, and deployment.",
+            "ANN, CNN, RNN and Transformer architectures, mostly in PyTorch, some Keras.",
         experience: [
-            "ANN — Feedforward networks for classification & regression",
-            "RNN/LSTM — Sequential data & time-series modeling",
-            "CNN — Image classification, object detection, feature extraction",
-            "Road Sign Detection with Mamba Transformer (98% accuracy)",
+            "NumPy library with hand-written backprop, trained on MNIST",
+            "RNN, LSTM and GRU in NumPy",
+            "Keras CNN on MNIST: 98.88% test accuracy",
+            "Transformer and GPT from scratch in PyTorch",
         ],
     },
     {
@@ -99,10 +100,10 @@ const skills: Skill[] = [
         description:
             "Natural Language Processing for text analysis, understanding, and generation. Experience with tokenization, embeddings, and transformer-based models.",
         experience: [
-            "Text preprocessing & tokenization pipelines",
-            "Word embeddings & semantic analysis",
-            "SRT-finder — intelligent text parsing & search",
-            "Transformer attention mechanism implementations",
+            "BPE tokenizer written from scratch",
+            "Embeddings and semantic search for RAG",
+            "Transformer attention implementations",
+            "LLM chatbot over business data",
         ],
     },
     {
@@ -110,9 +111,9 @@ const skills: Skill[] = [
         icon: <Eye className="w-8 h-8 md:w-10 md:h-10" />,
         color: "rgba(0, 255, 136, 0.15)",
         description:
-            "Proficient in computer vision with OpenCV for image processing, feature extraction, and real-time video analytics in robotics applications.",
+            "Computer vision with OpenCV for image processing, feature matching and real-time video.",
         experience: [
-            "OpenCV + YOLO for robotics at Forsche",
+            "OpenCV + YOLO at Forsche (detection, tracking)",
             "Image preprocessing for Deep Learning pipelines",
             "Real-time video stream processing",
             "Object tracking & detection systems",

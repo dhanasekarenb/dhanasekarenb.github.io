@@ -123,10 +123,10 @@ export default function InputLayer() {
                             fontFamily: "var(--font-outfit)",
                         }}
                     >
-                        Passionate about Deep Learning and Data Science, with strong
-                        proficiency in Python. Skilled in solving complex problems, actively
-                        contributing to the community through teaching initiatives, and
-                        engaging in collaborative learning.
+                        AI/ML engineer at Forsche Technology Solutions in Chennai. I build
+                        computer vision and LLM features that run inside the company&apos;s
+                        software, and I learn models by implementing them from scratch, from
+                        backpropagation in NumPy to a small GPT.
                     </p>
                 </motion.div>
 

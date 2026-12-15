@@ -25,7 +25,8 @@ export const metadata: Metadata = {
     "Portfolio",
     "Dhanasekaren Balasubramanian",
     "NeRF",
-    "Mamba Transformer",
+    "Computer Vision",
+    "LLM",
   ],
   openGraph: {
     title: "Dhanasekaren Balasubramanian | Neural Portfolio",

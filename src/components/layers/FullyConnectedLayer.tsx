@@ -17,11 +17,31 @@ interface Project {
 const projects: Project[] = [
     {
         title: "Road Sign Detection",
-        tech: "Mamba Transformer",
-        description: "State-of-the-art road sign detection system leveraging the Mamba Transformer architecture for real-time visual recognition with exceptional precision.",
-        highlights: ["Mamba Transformer architecture", "Real-time inference pipeline", "Custom dataset curation", "Edge-deployment optimized"],
-        accuracy: "98%",
-        tags: ["Deep Learning", "Computer Vision", "Transformer"],
+        tech: "YOLOv5 + CNN-Transformer",
+        description: "Final-year project. YOLOv5 finds traffic signs in a live camera feed and a small CNN-Transformer classifier names them, across the 43 GTSRB classes. A PyQt6 desktop app reads the results aloud.",
+        highlights: ["YOLOv5 detection", "43-class GTSRB classifier", "Laptop and phone camera", "PyQt6 app with voice output"],
+        tags: ["Computer Vision", "PyTorch", "YOLO"],
+    },
+    {
+        title: "Transformer and GPT from Scratch",
+        tech: "PyTorch",
+        description: "A Transformer encoder built one piece at a time, then small GPT models trained on Tiny Shakespeare with character, word and a self-written BPE tokenizer.",
+        highlights: ["Multi-head attention", "Positional encoding", "Own BPE tokenizer", "Val loss 1.54 (character GPT)"],
+        tags: ["Deep Learning", "NLP", "Transformers"],
+    },
+    {
+        title: "Deep Learning from Scratch",
+        tech: "NumPy",
+        description: "A small NumPy library with convolution, pooling, linear layers and SGD, each with a hand-written backward pass, used to train an MLP on MNIST. Also RNN, LSTM and GRU in NumPy.",
+        highlights: ["Hand-written backprop", "Conv2D and MaxPool", "RNN, LSTM, GRU", "MNIST"],
+        tags: ["Deep Learning", "NumPy", "Fundamentals"],
+    },
+    {
+        title: "Autonomous Car (AI controller)",
+        tech: "ROS 2 + PyTorch",
+        description: "The AI part of an autonomous-car project: LiDAR preprocessing, an MLP that learns to copy a rule-based driver, and a live ROS 2 controller with an emergency stop and a watchdog.",
+        highlights: ["Imitation learning", "36-sector LiDAR features", "ROS 2 nodes", "Built for NVIDIA Isaac Sim"],
+        tags: ["Robotics", "PyTorch", "ROS 2"],
     },
     {
         title: "Online Learning Platform",
@@ -32,10 +52,10 @@ const projects: Project[] = [
     },
     {
         title: "SRT-finder",
-        tech: "Research Tool",
-        description: "Specialized search and retrieval tool designed for efficient subtitle/text file parsing and intelligent content discovery.",
-        highlights: ["Text parsing engine", "Intelligent search algorithms", "File format handling", "Performance optimization"],
-        tags: ["Python", "Algorithms", "NLP"],
+        tech: "Python script",
+        description: "Sorts a movie collection: every movie folder without a .srt subtitle file is moved to a separate folder.",
+        highlights: ["Folder scanning", "Command-line arguments", "File moves with shutil"],
+        tags: ["Python", "Automation"],
     },
 ];
 

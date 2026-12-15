@@ -15,27 +15,27 @@ interface Experience {
 
 const experiences: Experience[] = [
     {
-        title: "AI & ML Engineer",
+        title: "AI/ML Engineer",
         company: "Forsche Technology Solutions",
-        period: "Dec 2025 — Present",
-        description: "Development and training of various Deep Learning algorithms. Working with OpenCV and YOLO for robotics applications.",
-        highlights: ["Deep Learning algorithms", "OpenCV & YOLO for robotics", "Model development & training", "Production deployment"],
+        period: "Dec 2025 – Present",
+        description: "Computer vision and LLM features used in the company's software: YOLO models for oil palm fruit detection and ripeness grading served through FastAPI, a chatbot that answers business questions from MongoDB, document Q&A with RAG, and a learning management system with an AI assistant.",
+        highlights: ["YOLO detection and ripeness grading", "LLM chatbot over MongoDB", "RAG with OCR", "LMS with an AI assistant"],
         poolValue: 0.99,
     },
     {
         title: "Deep Learning Intern",
         company: "Tech Jose",
-        period: "March 2025 — May 2025",
-        description: "Focused on Neural Radiance Fields (NeRF) and 3D reconstruction pipeline development.",
-        highlights: ["NeRF-based 3D reconstruction", "Novel view synthesis", "Deep learning model optimization", "Research & prototyping"],
+        period: "Mar 2025 – May 2025",
+        description: "Explored NeRF-based 3D reconstruction as a way to make 3D assets for websites without a 3D artist.",
+        highlights: ["COLMAP camera poses", "NeRF training with Instant-NGP", "3D assets for the web"],
         poolValue: 0.98,
     },
     {
-        title: "ML Engineer",
+        title: "Machine Learning Intern",
         company: "Polenza",
-        period: "2024",
-        description: "Designed and implemented machine learning algorithms for production systems.",
-        highlights: ["ML algorithm design", "Data pipeline architecture", "Model deployment", "Performance optimization"],
+        period: "Jul 2024 – Aug 2024",
+        description: "Implemented core machine learning algorithms from scratch in Python.",
+        highlights: ["Classical ML from scratch", "Python"],
         poolValue: 0.94,
     },
 ];
