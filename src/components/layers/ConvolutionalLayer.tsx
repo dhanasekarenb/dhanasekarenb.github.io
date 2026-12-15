@@ -16,7 +16,7 @@ export default function ConvolutionalLayer() {
             layer="01"
             layerName="Convolution"
             title="Skills"
-            intro="What I use, and where I have used it. I learn a method by implementing it, from backpropagation in NumPy to a small GPT."
+            intro="What I use, and where I have used it."
         >
             <div className="grid gap-6 md:grid-cols-[240px_1fr] md:gap-8">
                 <div role="tablist" aria-label="Skill groups" className="flex flex-wrap gap-1 md:flex-col md:flex-nowrap">

@@ -8,7 +8,7 @@ export const profile = {
     linkedin: "https://www.linkedin.com/in/dhanasekarenb/",
     github: "https://github.com/dhanasekarenb",
     intro:
-        "I build computer vision and LLM features at Forsche Technology Solutions. A YOLO API that grades oil palm fruit and a chatbot that answers business questions from MongoDB both run in the company's software.",
+        "I work on computer vision and LLMs, from object detection to RAG chatbots. I learn a model by building it from scratch, from backpropagation in NumPy to a small GPT, then see it through to a working API.",
 };
 
 const repo = (name: string) => `https://github.com/dhanasekarenb/${name}`;
@@ -42,7 +42,7 @@ export const skills: SkillGroup[] = [
         name: "Computer vision",
         tools: ["Ultralytics YOLO", "object detection", "image classification", "tracking", "OpenCV", "dataset annotation"],
         usedIn: [
-            { text: "Oil palm fruit detection, ripeness grading and counting at Forsche" },
+            { text: "Oil palm fruit detection, ripeness grading and counting at Forsche.ai" },
             { text: "Road sign detection with YOLOv5 and a CNN-Transformer classifier", href: repo("RoadSignDetectionUsingMambaTransformer") },
             { text: "Pneumonia classifier on chest X-rays with DenseNet-121", href: repo("pneumonia-cxr-classifier") },
             { text: "OpenCV notebooks, from filters to video, motion and tracking", href: repo("OpenCV") },
@@ -52,7 +52,7 @@ export const skills: SkillGroup[] = [
         name: "LLMs and NLP",
         tools: ["RAG", "embeddings", "OCR", "prompt engineering", "LoRA and QLoRA fine-tuning", "Ollama", "Groq", "Gemini API"],
         usedIn: [
-            { text: "Chatbot that turns business questions into MongoDB queries, deployed at Forsche" },
+            { text: "Chatbot that turns business questions into MongoDB queries, deployed at Forsche.ai" },
             { text: "RAG pipelines for document Q&A with OCR, chunking and vector search" },
             { text: "Fine-tuning Qwen and Llama on question-to-query data" },
             { text: "GPT with a self-written BPE tokenizer", href: repo("Transformers") },
@@ -72,7 +72,7 @@ export const skills: SkillGroup[] = [
         name: "Engineering",
         tools: ["Python", "SQL", "FastAPI", "Flask", "Streamlit", "MongoDB", "PostgreSQL", "ChromaDB", "Qdrant", "Docker", "Git", "Linux"],
         usedIn: [
-            { text: "FastAPI service that Forsche's software calls in production, plus a Flask demo" },
+            { text: "FastAPI service used in production at Forsche.ai, plus a Flask demo" },
             { text: "Learning management system in React, Go and PostgreSQL" },
             { text: "Streamlit app for the X-ray model", href: repo("pneumonia-cxr-classifier") },
             { text: "ROS 2 controller for an autonomous car", href: repo("autonomous-car") },
@@ -83,7 +83,7 @@ export const skills: SkillGroup[] = [
 export const experience = [
     {
         title: "AI/ML Engineer",
-        company: "Forsche Technology Solutions, Chennai",
+        company: "Forsche.ai, Chennai",
         period: "Dec 2025 – Present",
         points: [
             "Built YOLO object detection and classification models that find oil palm fruit bunches, grade them into four ripeness classes and count them, fine-tuned from pretrained weights on a custom-annotated dataset.",

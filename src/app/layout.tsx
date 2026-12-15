@@ -4,7 +4,7 @@ import { GeistMono } from "geist/font/mono";
 import "./globals.css";
 
 const description =
-    "AI/ML engineer in Chennai. Computer vision and LLM features in production at Forsche Technology Solutions, and models built from scratch, from NumPy backprop to a small GPT.";
+    "AI/ML engineer in Chennai working on computer vision and LLMs, with models built from scratch, from NumPy backprop to a small GPT.";
 
 export const metadata: Metadata = {
     title: "Dhanasekaren Balasubramanian · AI/ML Engineer",
