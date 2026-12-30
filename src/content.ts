@@ -15,6 +15,11 @@ const repo = (name: string) => `https://github.com/dhanasekarenb/${name}`;
 
 export const results = [
     {
+        value: "63.0%",
+        label: "Execution accuracy of my fine-tuned text-to-SQL model on 500 held-out phrasings, up from 13.4% untuned",
+        href: repo("InvenTalk"),
+    },
+    {
         value: "92.1%",
         label: "Road-sign classifier accuracy on the GTSRB test set, 12,630 images",
         href: repo("RoadSignDetectionUsingMambaTransformer"),
@@ -23,11 +28,6 @@ export const results = [
         value: "0.97",
         label: "ROC-AUC of the pneumonia X-ray model on the 624-image held-out test set",
         href: repo("pneumonia-cxr-classifier"),
-    },
-    {
-        value: "1.54",
-        label: "Validation loss of a 6-layer character GPT built from scratch",
-        href: repo("Transformers"),
     },
 ];
 
@@ -55,6 +55,7 @@ export const skills: SkillGroup[] = [
             { text: "Chatbot that turns business questions into MongoDB queries, deployed at Forsche.ai" },
             { text: "RAG pipelines for document Q&A with OCR, chunking and vector search" },
             { text: "Fine-tuning Qwen and Llama on question-to-query data" },
+            { text: "InvenTalk, a Qwen3.5-2B LoRA that turns questions into SQL", href: repo("InvenTalk") },
             { text: "GPT with a self-written BPE tokenizer", href: repo("Transformers") },
         ],
     },
@@ -91,6 +92,7 @@ export const experience = [
             "Built an LLM chatbot, deployed in the same software, that turns plain-language business questions into MongoDB queries, with the company's data rules built into query generation.",
             "Built RAG pipelines for document Q&A (OCR, chunking, embeddings, vector search) and fine-tuned small open-source LLMs (Qwen, Llama) on question-to-query datasets.",
             "Developed a full-stack learning management system (React, Go, PostgreSQL) with an AI assistant and AI lessons on Groq and Ollama; the DevOps team deployed it.",
+            "Train students alongside engineering work.",
         ],
     },
     {
@@ -112,7 +114,7 @@ export const experience = [
 export const education = {
     degree: "B.E. Computer Science and Engineering",
     school: "Sri Ramanujar Engineering College (Anna University)",
-    detail: "CGPA 8.44/10",
+    detail: "CGPA 8.46/10",
     period: "Jul 2021 – May 2025",
 };
 
@@ -125,6 +127,22 @@ export type Project = {
 };
 
 export const projects: Project[] = [
+    {
+        title: "InvenTalk, text-to-SQL model",
+        stack: "Qwen3.5-2B · LoRA · PostgreSQL",
+        description:
+            "A small open model that turns English and Hinglish questions about an inventory database into a SQL query and a chart. I built the 3,286-row training set by running every gold query, and released the weights on Hugging Face.",
+        metric: { value: "63.0%", label: "execution accuracy on 500 held-out phrasings, 13.4% before tuning" },
+        href: repo("InvenTalk"),
+    },
+    {
+        title: "PyTorch Explainers",
+        stack: "TypeScript · PyTorch",
+        description:
+            "A live site that opens up neural networks such as ResNet, GPT-2, LSTM, YOLO and CLIP. Click a part of a network to see the real numbers behind it. Nine of the models run in the browser.",
+        metric: { value: "67", label: "interactive explainers" },
+        href: "https://pytorch-explainers.pages.dev",
+    },
     {
         title: "Road sign detection",
         stack: "YOLOv5 · PyTorch · PyQt6",
@@ -149,23 +167,11 @@ export const projects: Project[] = [
         metric: { value: "1.54", label: "validation loss, 6-layer character GPT" },
         href: repo("Transformers"),
     },
-    {
-        title: "Autonomous car, AI controller",
-        stack: "ROS 2 · PyTorch",
-        description:
-            "LiDAR scans reduced to 36 sectors, an MLP that imitates a rule-based driver (trained on 4,000 synthetic scans), and a live ROS 2 controller with an emergency stop and a watchdog. Built for NVIDIA Isaac Sim.",
-        href: repo("autonomous-car"),
-    },
-    {
-        title: "Deep learning in NumPy",
-        stack: "Python · NumPy",
-        description:
-            "Convolution, pooling, linear layers, softmax and SGD with every backward pass written by hand, used to train an MLP on MNIST. RNN, LSTM and GRU in NumPy too.",
-        href: repo("AIML"),
-    },
 ];
 
 export const moreWork = [
+    { title: "Autonomous car", text: "ROS 2 controller: an MLP that learns to drive from LiDAR scans, with an emergency stop", href: repo("autonomous-car") },
+    { title: "NumPy deep learning", text: "Convolution, pooling, RNN, LSTM and GRU with hand-written backward passes", href: repo("AIML") },
     { title: "Aptitude quiz", text: "Aptitude and TNPSC practice quiz with questions from Groq", href: repo("llm-aptitude-learner"), live: "https://llm-powered-aptitute-learner.vercel.app" },
     { title: "BYOL to JEPA", text: "Self-supervised learning experiments, from BYOL to JEPA", href: repo("JEPA-implementation") },
     { title: "FORVIZ", text: "Face detection with YuNet and face tracking, my part of a team build", href: repo("FORVIZ") },

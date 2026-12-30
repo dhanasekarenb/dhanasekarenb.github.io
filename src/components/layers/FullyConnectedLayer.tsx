@@ -37,7 +37,7 @@ export default function FullyConnectedLayer() {
     const [first, second, ...rest] = projects;
 
     return (
-        <Section id="projects" layer="03" layerName="Dense" title="Projects" intro="Each one links to its code. Figures come from runs I can reproduce, with the steps in each README.">
+        <Section id="projects" layer="03" layerName="Dense" title="Projects" intro="Each one links to its code or live site. Figures come from runs I can reproduce, with the steps in each README.">
             <div className="grid gap-4 md:grid-cols-2">
                 <ProjectCard p={first} wide />
                 <ProjectCard p={second} wide />
